@@ -1,0 +1,1 @@
+> Markdown creates blockquotes email-style by prefixing each line with the >
